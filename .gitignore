@@ -1,0 +1,5 @@
+# 하네스 런타임 상태 (리뷰·Codex 완료 신호, 로그)
+.claude-status/
+
+# 개인 Claude Code 설정
+.claude/settings.local.json
